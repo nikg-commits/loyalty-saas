@@ -1,0 +1,36 @@
+# Dependencies / build
+node_modules/
+.next/
+out/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.pkpass
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
+
+# Private research (screenshots, interview notes)
+research/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local database files
+.data/
+*.tsbuildinfo
+next-env.d.ts
+# Vendored wasm copied at install time
+public/vendor/
